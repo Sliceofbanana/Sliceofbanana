@@ -59,25 +59,6 @@ Location:
 
 </div>
 
----
-
-# 📊 GitHub Stats
-
-<div align="center">
-
-<img 
-  height="180em" 
-  src="https://github-readme-stats-sigma-five.vercel.app/api?username=sliceofbanana&show_icons=true&theme=tokyonight&hide_border=true&border_radius=15"
-/>
-
-<img 
-  height="180em" 
-  src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=sliceofbanana&layout=compact&theme=tokyonight&hide_border=true&border_radius=15"
-/>
-
-</div>
-
----
 
 # 🔥 GitHub Streak
 
