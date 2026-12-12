@@ -31,7 +31,7 @@ Role:
 
 Experience:
   - Web Developer at Camp Digital
-  - Tech Manager at Agila Tax Management Services
+  - Freelance Website Developer / UI/UX Designer
 
 Education:
   - Bachelor of Science in Computer Engineering
