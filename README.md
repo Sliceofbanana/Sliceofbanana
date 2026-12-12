@@ -42,9 +42,6 @@ Focus:
   - Modern UI/UX
   - Scalable Web Applications
 
-Project:
-  - Founder of Project SNGDNN (Coming Soon)
-
 Location:
   - Cebu, Philippines
 ```
